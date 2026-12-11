@@ -1,0 +1,25 @@
+# Hydrocast scenario configuration
+terrain:
+  size: 192
+  seed: 3
+  method: spectral_fbm       # or "ridged"
+  beta: 2.6
+  resolution_m: 30.0
+  elevation_range_m: 800.0
+
+classification:
+  seed: 3
+  test_size: 0.2
+  n_estimators: 120
+  max_depth: 14
+
+physics:
+  rainfall_mm_per_hr: [10.0, 40.0, 100.0]   # sweep of intensities
+  num_steps: 60
+  dt_seconds: 300.0                          # 5-minute step
+  drain_borders: true
+
+output:
+  outdir: outputs
+  save_animation: true
+  animation_max_frames: 200

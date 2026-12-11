@@ -1,0 +1,23 @@
+# ==========================================
+# HydroCast Project Dependencies
+# ==========================================
+
+# Core Math & Scientific Computing (Arrays, Matrices, Spatial Math)
+numpy
+scipy
+
+# Machine Learning & AI (Random Forest, K-Means, Feature Extraction)
+scikit-learn
+
+# Image Processing & Computer Vision (GLCM Texture, Morphological Operations)
+opencv-python
+
+# Visualization & Animation (Plotting, Heatmaps, GIF/Video Export)
+matplotlib
+imageio
+imageio-ffmpeg
+
+# Utilities, Config & Procedural Map Generation
+PyYAML          # For reading config.yaml
+tqdm            # For progress bars during AI training and simulation
+noise           # For generating synthetic Perlin noise maps (DEM/Landcover)
